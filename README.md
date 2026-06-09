@@ -32,7 +32,8 @@ An addictive,  2D endless runner game featuring  arcade-style gameplay. Built fo
 ## Screen Shots:
 <img width="720" height="1612" alt="screenshot-1780326348008-1" src="https://github.com/user-attachments/assets/fd25dc10-6435-40cb-a340-d061d8eec9ed" />
 
-<img width="720" height="1612" alt="screenshot-1780326348008-1" src="https://github.com/user-attachments/assets/b2d346ee-33ba-454d-b282-2d07d96ba068" />
+<img width="720" height="1612" alt="screenshot-1780326348779-2" src="https://github.com/user-attachments/assets/8da71875-3fbb-4417-8ad2-773a4aded411" />
+
 
 ##  Author
 
