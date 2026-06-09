@@ -1,6 +1,6 @@
 # Pixel Runner
 
-An addictive, retro-inspired 2D endless runner game featuring vibrant pixel art and smooth arcade-style gameplay. Built natively for the web, it challenges your reflexes as the speed and obstacles ramp up over time!
+An addictive,  2D endless runner game featuring  arcade-style gameplay. Built for the web technology html css js.
 
  **[Play Live on Netlify](https://pixelrunnerbyarpan.netlify.app)**
 
@@ -8,19 +8,16 @@ An addictive, retro-inspired 2D endless runner game featuring vibrant pixel art 
 
 ## Features
 
-* **Retro Aesthetics:** Beautiful, nostalgic pixel-art graphics and custom animations.
-* **Dynamic Difficulty:** Obstacles speed up over time to continuously challenge your high score.
-* **Lightweight & Fast:** Pure frontend build with zero heavy dependencies, ensuring instant loading.
-* **Instant Web Play:** Fully responsive and optimized to run directly in any modern browser.
-
+*  Beautiful, nostalgic pixel-art graphics and custom animations.
+*  Obstacles speed up over time to continuously challenge your high score.
+*  Pure frontend build with zero heavy dependencies, ensuring instant loading.
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-* **HTML5:** Game structure and canvas rendering.
-* **CSS3:** Retro styling, layouts, and responsiveness.
-* **JavaScript (ES6):** Core game loop, collision detection, physics, and score tracking.
-
+* **HTML5:** 
+* **CSS3:**
+* **JavaScript :** 
 ---
 
 ##  How to Play
@@ -31,6 +28,11 @@ An addictive, retro-inspired 2D endless runner game featuring vibrant pixel art 
 4. Try to break your own high score!
 
 ---
+
+## Screen Shots:
+<img width="720" height="1612" alt="screenshot-1780326348008-1" src="https://github.com/user-attachments/assets/fd25dc10-6435-40cb-a340-d061d8eec9ed" />
+
+<img width="720" height="1612" alt="screenshot-1780326348008-1" src="https://github.com/user-attachments/assets/b2d346ee-33ba-454d-b282-2d07d96ba068" />
 
 ##  Author
 
